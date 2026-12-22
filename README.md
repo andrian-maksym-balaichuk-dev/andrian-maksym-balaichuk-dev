@@ -11,6 +11,7 @@ I own lane guidance from architecture through regression testing and maintain th
 | Project | What to look for |
 |---|---|
 | [anpcx](https://github.com/andrian-maksym-balaichuk-dev/anpcx) | Skip redundant configuration in C++ builds with CMake, Ninja and Conan. |
+| [WhyNot](https://github.com/andrian-maksym-balaichuk-dev/why_not) | Count the first failed check in a C++ hot loop, then inspect the rejection histogram. |
 | [AsmStudio](https://github.com/andrian-maksym-balaichuk-dev/asm_studio) | Inspect control flow, apply compiler optimizations and simulate the result. |
 | [function_wrapper](https://github.com/andrian-maksym-balaichuk-dev/function_wrapper) | Wrap overloaded C++17 callables with explicit ownership and multiple signatures. |
 | [cpp-cmake-conan](https://github.com/andrian-maksym-balaichuk-dev/cpp-cmake-conan) | Start a C++23 library with separate app, test and benchmark targets. |
