@@ -1,14 +1,10 @@
-![A route across a riverside city at night](route.png)
+[![Andrian-Maksym Balaichuk · Senior C++ Software Engineer · Bratislava, Slovakia](routing.svg)](https://andrian-maksym-balaichuk-dev.github.io/)
 
-# Andrian-Maksym Balaichuk
+[**Try the route graph ↗**](https://andrian-maksym-balaichuk-dev.github.io/)　·　[Projects](#selected-projects)　·　[Benchmarks](#why-i-benchmark-build-configurations-separately)　·　[LinkedIn](https://www.linkedin.com/in/andrian-maksym-balaichuk/)
 
-**Senior C++ Software Engineer** · Bratislava, Slovakia
-
-I build the C++ routing engine and navigation SDK at Sygic, part of Eurowag. When I make graph search faster, I also check which roads it selects. A shortcut for a car can put a truck on the wrong side of a low bridge.
+I work on **Sygic’s C++ routing engine and navigation SDK** at Eurowag. When I make graph search faster, I check which roads it selects. A shortcut for a car can put a truck on the wrong side of a low bridge.
 
 I own lane guidance from architecture through regression testing and maintain the JNI bindings that connect Android apps to native C++.
-
-[Portfolio](https://andrian-maksym-balaichuk-dev.github.io/) · [LinkedIn](https://www.linkedin.com/in/andrian-maksym-balaichuk/)
 
 ## Selected projects
 
